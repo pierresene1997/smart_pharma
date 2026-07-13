@@ -1,0 +1,61 @@
+name: smart_pharma
+description: Application de géolocalisation des pharmacies.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  connectivity_plus: ^6.0.5
+
+  # LOCALISATION GPS
+  geolocator: ^10.1.0
+
+  # CARTE OPENSTREETMAP
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+
+  # LECTURE FICHIER EXCEL
+  excel: ^4.0.2
+
+  # FIREBASE
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.5.0
+
+  # PHOTO ORDONNANCE
+  image_picker: ^1.0.7
+
+  # OUVRIR ITINERAIRE
+  url_launcher: ^6.3.0
+
+  # GRAPHIQUES ADMIN
+  fl_chart: ^0.68.0
+
+  # ICONE APPLICATION
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/pharmacies.xlsx
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo smart-pharma.png"
+  remove_alpha_ios: true

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "506920121131",
+    "project_id": "smart-pharma-db23a",
+    "storage_bucket": "smart-pharma-db23a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506920121131:android:02075d5edd1d9afa66cb6e",
+        "android_client_info": {
+          "package_name": "com.example.smart_pharma"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC64LvXc3U9W4JBj_Ss5cKS9U_ohAd4sfQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
